@@ -27,6 +27,26 @@ HyperDex studies copy trading on [Hyperliquid](https://hyperliquid.xyz). A separ
 > The repo showcases the data pipeline, the faithful simulation engine, the risk layer
 > and the validation methodology — not a live system and not a claim of profitability.
 
+<details>
+<summary><strong>Two separate workflows</strong> · Diagram and example</summary>
+
+```mermaid
+flowchart TD
+A[Research scripts] --> B[Holdout and statistical checks]
+B --> C[Manual review]
+D[Market and account events] --> E[Runtime risk checks]
+E --> F[Paper simulation]
+classDef core fill:#191920,stroke:#FF509E,color:#FFF7FB
+class C,F core
+```
+
+The research scripts and the simulator run separately. A simulated copy can appear in the runtime log without having passed the research checks. See the [architecture](#architecture) for the module boundaries.
+
+**Suggested next check**  
+Compare a brief mark-price move with the ten-second liquidation polling interval. A move entirely between polls can disappear from the simulation.
+
+</details>
+
 ## Why it's built this way
 
 Most retail trading bots are built first and validated never. HyperDex inverts that:
@@ -120,3 +140,9 @@ backend/
 ---
 
 *Solo project — autodidact. Built end-to-end: data pipeline, simulation, risk, deployment.*
+
+---
+
+<a href="https://github.com/ablanchard-dev"><img width="100%" src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/edb1c33353f4785d3991c06272c768fb8bdbb7b2/assets/motion-hd/signature.gif" alt="DXT Research · Alexandre Blanchard"></a>
+
+[Profile](https://github.com/ablanchard-dev) &nbsp; / &nbsp; [Polyoracle](https://github.com/ablanchard-dev/polyoracle#readme) &nbsp; · &nbsp; [Edge Factory](https://github.com/ablanchard-dev/edge-factory#readme) &nbsp; / &nbsp; [All repositories](https://github.com/ablanchard-dev?tab=repositories)
