@@ -1,9 +1,13 @@
-# HyperDex
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/hyperdex-mobile.gif">
+  <img src="https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/hyperdex.gif" alt="HyperDex · Two moving tracks represent a source account and a simulated copy" width="100%">
+</picture>
 
-A research-grade **copy-trading framework** for the [Hyperliquid](https://hyperliquid.xyz)
-perpetuals DEX, built with a **validation-first discipline**: edge research is done in a
-separate harness before any strategy is taken seriously, so the project never builds a
-live engine on top of a strategy that only looks good in-sample.
+<sub>[DXT Research](https://github.com/ablanchard-dev) &nbsp; / &nbsp; Hyperliquid · Paper trading &nbsp; · &nbsp; [3D animation](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/motion/hyperdex.gif) &nbsp; · &nbsp; [Still image](https://raw.githubusercontent.com/ablanchard-dev/ablanchard-dev/cd426122b922af6f1e0abc06374e0a621677ce43/assets/titanium/hyperdex.jpg)</sub>
+
+[Architecture](#architecture) &nbsp; · &nbsp; [Highlights](#highlights) &nbsp; · &nbsp; [Known limitations](#known-limitations)
+
+HyperDex studies copy trading on [Hyperliquid](https://hyperliquid.xyz). A separate validation pipeline checks candidate strategies before the paper runner simulates orders.
 
 > **Status: paper-only / research.** This repository runs in paper / dry-run only —
 > there is no live trading runner. The order-submission client (`execution/exchange.py`)
